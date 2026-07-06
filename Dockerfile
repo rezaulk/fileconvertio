@@ -3,7 +3,7 @@ FROM node:20-slim AS frontend-build
 WORKDIR /app
 
 COPY package.json package-lock.json ./
-RUN npm install --ignore-scripts
+RUN npm install
 
 # Copy only what Vite needs to build
 COPY index.html vite.config.ts tsconfig.json tsconfig.app.json postcss.config.js tailwind.config.ts ./
