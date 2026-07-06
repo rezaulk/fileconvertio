@@ -1,0 +1,6 @@
+run command
+npm run dev 
+
+production command
+
+npm run build

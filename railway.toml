@@ -1,0 +1,12 @@
+# Single service — Vite frontend + ASP.NET Core API in one Docker image.
+# The .NET app serves static files from wwwroot (the Vite build output) and
+# handles all /api/* routes. No separate frontend service needed.
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+healthcheckPath = "/health"
+healthcheckTimeout = 120
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 3
