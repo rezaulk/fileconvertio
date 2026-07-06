@@ -8,6 +8,7 @@ RUN npm install
 # Copy only what Vite needs to build
 COPY index.html vite.config.ts tsconfig.json tsconfig.app.json tsconfig.node.json postcss.config.js tailwind.config.ts ./
 COPY client/ ./client/
+COPY public/ ./public/
 
 # Empty string = relative URLs → same-origin API calls (no CORS needed)
 ARG VITE_DOC_API_URL=""
